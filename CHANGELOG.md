@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.2] - 2026-12-03
+
+- Ruhige Farben in der Bedienhilfe (Schwarz, Weiss, Rot).
+
 ## [2.1.1] - 2026-11-25
 
 - Aktueller Baukasten, einheitliche Version.
