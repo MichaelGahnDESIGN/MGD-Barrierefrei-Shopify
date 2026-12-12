@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.1.2] - 2026-12-12
+
+- Sauberes Release: Farben jetzt Schwarz, Weiß und Rot, neuer roter Nutzungshinweis mit Support-Hinweis, Impressum aufgeräumt.
+- Am Aussehen und an den Funktionen ändert sich sonst nichts. Der Baukasten (Kit 1.23.0) gilt nur für WordPress, hier ändert sich dadurch nichts.
+
 ## [2.1.1] - 2026-11-25
 
 - Aktueller Baukasten, einheitliche Version.
