@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.1.3] - 2026-12-24
+
+- Neu: Hinweise zu Lizenz und Diensten (Datei `LICENSE` liegt jetzt im Paket, Verweise im README). Diese Version steht weiter unter der GPL. Der MGD-Lizenzvertrag gilt erst ab Version 3.0.0, bereits veröffentlichte GPL-Versionen bleiben GPL.
+- Funktionen und Aussehen bleiben gleich. Der Baukasten gilt nur für WordPress, Shopware und JTL, hier ändert sich dadurch nichts.
+
 ## [2.1.2] - 2026-12-12
 
 - Sauberes Release: Farben jetzt Schwarz, Weiß und Rot, neuer roter Nutzungshinweis mit Support-Hinweis, Impressum aufgeräumt.

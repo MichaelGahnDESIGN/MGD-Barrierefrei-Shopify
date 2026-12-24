@@ -9,7 +9,7 @@ output="release/MGD-Barrierefrei-Shopify-${version}.zip"
 rm -f "$output"
 # Staging mit Rechten 644/755 (Netzlaufwerk liefert 700), keine Punkt-Dateien
 stage=$(mktemp -d)
-cp -R VERSION README.md SECURITY.md CHANGELOG.md shopify.app.toml extensions docs "$stage/"
+cp -R VERSION LICENSE README.md SECURITY.md CHANGELOG.md shopify.app.toml extensions docs "$stage/"
 find "$stage" \( -name '.DS_Store' -o -name '.smbdelete*' \) -delete
 find "$stage" -type d -exec chmod 755 {} +
 find "$stage" -type f -exec chmod 644 {} +
