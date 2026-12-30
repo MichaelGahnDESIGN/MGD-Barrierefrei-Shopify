@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.4] - 2026-12-30
+
+- Lizenz- und Hinweisdateien auf den Stand vom 30.12.2026 gebracht. An den Funktionen ändert sich nichts.
+
 ## [2.1.3] - 2026-12-24
 
 - Neu: Hinweise zu Lizenz und Diensten (Datei `LICENSE` liegt jetzt im Paket, Verweise im README). Diese Version steht weiter unter der GPL. Der MGD-Lizenzvertrag gilt erst ab Version 3.0.0, bereits veröffentlichte GPL-Versionen bleiben GPL.
